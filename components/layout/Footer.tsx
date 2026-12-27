@@ -28,6 +28,7 @@ const footerLinks = {
     { href: '/pricing', label: 'Pricing' },
     { href: '/download', label: 'Download' },
     { href: '/docs', label: 'Documentation' },
+    { href: '/blog/digital-tools-for-small-businesses-and-contractors', label: 'Blog' },
   ],
   modules: [
     { href: '/best-pos-bhutan', label: 'Best POS in Bhutan' },

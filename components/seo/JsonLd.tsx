@@ -192,6 +192,50 @@ export function BreadcrumbJsonLd({ items }: { items: { name: string; url: string
   return <JsonLd data={data} />
 }
 
+export function ArticleJsonLd({
+  headline,
+  description,
+  url,
+  datePublished,
+}: {
+  headline: string
+  description: string
+  url: string
+  datePublished: string
+}) {
+  const data = {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline,
+    description,
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      '@id': url,
+    },
+    url,
+    datePublished,
+    dateModified: datePublished,
+    inLanguage: 'en',
+    author: {
+      '@type': 'Organization',
+      name: 'Jinda POS',
+      url: 'https://jindapos.com',
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: 'Jinda POS',
+      url: 'https://jindapos.com',
+      logo: {
+        '@type': 'ImageObject',
+        url: 'https://jindapos.com/images/logo.png',
+      },
+    },
+    image: 'https://jindapos.com/og-image.png',
+  }
+
+  return <JsonLd data={data} />
+}
+
 export function FAQPageJsonLd({ faqs }: { faqs: { question: string; answer: string }[] }) {
   const data = {
     '@context': 'https://schema.org',

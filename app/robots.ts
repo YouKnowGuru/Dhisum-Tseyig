@@ -18,6 +18,8 @@ export default function robots(): MetadataRoute.Robots {
           '/inventory-management-bhutan',
           '/pos-software-thimphu',
           '/pos-software-phuntsholing',
+          '/blog',
+          '/blog/*',
           '/features',
           '/pricing',
           '/download',
